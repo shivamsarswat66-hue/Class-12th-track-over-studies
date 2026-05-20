@@ -1,0 +1,6 @@
+{
+  "name": "JEE & 12th Study Tracker",
+  "description": "A study organizer and simulation suite for Class 12th and JEE students, with offline support, note organizer, calendar, interactive Physics/Chemistry canvas, and custom Gemini study tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
